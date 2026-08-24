@@ -16,5 +16,19 @@ if you add a space to the star in k loop it became like a beautifully centered t
 ## countDigits
 
 Tried using inbuilt methods
+```
 let num=-343
 console.log((Math.abs(num).toString()).length)
+```
+
+## palindromeNum
+
+```
+while (num > 0) {
+let remainder = num % 10;
+reverse = reverse \* 10 + remainder;
+num = Math.floor(num / 10);
+}
+```
+
+Remember how this works
