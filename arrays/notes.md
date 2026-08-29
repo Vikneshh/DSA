@@ -48,3 +48,10 @@ The mistake you made is first you found the smallest and then found the differen
 
 - Find the difference
 - Find the smallest number and update it
+
+## mergeSortedArrays
+
+You spent like 2 hours to solve this and after getting a hint from chatgpt to tranverse from back then you solved it right.The mistake you did is if you iterate from start you will lose elements when replacing them so traversing from the last is the best possible approach out there for this particular problem.
+
+Akshay solved the problem slightly in a different manner, go through it once again too.
+Because it is best to not go through the loop while you can still break at the top due to shortage of elements.
