@@ -61,3 +61,9 @@ Because it is best to not go through the loop while you can still break at the t
 Two pointer basic approach but one thing to note over there is fill method usage because i was stuck how can i position zeros at the last.Firstly you thought we can swap values but in the midway that doesnt seem to work so you gone with two pointers and the only thing which we stuck was how to fill with 0's.
 
 Then you got the right thing,you can use for loop to fill zeros or Array.fill(0,startNum) but both have same complexities and according to gemini fill() method is good bcoz of its optimization mechanism under the hood.
+
+## maxConsecutiveOnes
+
+The big mistake you made is not comparing the maximum value in else statement and return statement but after dry running you found it but it should come intutively.
+
+Akshay used Math.max() to find max value instead of ternary operators which is a good move for code readbility.
