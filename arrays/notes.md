@@ -55,3 +55,9 @@ You spent like 2 hours to solve this and after getting a hint from chatgpt to tr
 
 Akshay solved the problem slightly in a different manner, go through it once again too.
 Because it is best to not go through the loop while you can still break at the top due to shortage of elements.
+
+## moveZeros
+
+Two pointer basic approach but one thing to note over there is fill method usage because i was stuck how can i position zeros at the last.Firstly you thought we can swap values but in the midway that doesnt seem to work so you gone with two pointers and the only thing which we stuck was how to fill with 0's.
+
+Then you got the right thing,you can use for loop to fill zeros or Array.fill(0,startNum) but both have same complexities and according to gemini fill() method is good bcoz of its optimization mechanism under the hood.
