@@ -67,3 +67,12 @@ Then you got the right thing,you can use for loop to fill zeros or Array.fill(0,
 The big mistake you made is not comparing the maximum value in else statement and return statement but after dry running you found it but it should come intutively.
 
 Akshay used Math.max() to find max value instead of ternary operators which is a good move for code readbility.
+
+## missingNumber
+
+The only thing to remember in this question is:
+
+```
+Formula of Sum of all natural numbers which is
+n*(n+1)/2
+```
