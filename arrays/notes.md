@@ -89,3 +89,10 @@ Your solution creates a hashMap which contains (n/2)-1 of pairs roughly.If 1000 
 But akshay had a great idea of solving this without a hashmap which i thought as impossible to solve this problem without an extra space.I was wrong ,he came up with a mind boggling solution of Bitwise XOR.Look more about in code.Bitwise XOR is if elements are same it returns 0 and if different then it returns 1.
 
 Whenever you want to eliminate duplicates use XOR(^)
+
+## findDegreeOfVertex
+
+Took more time than expected, it is a straightforward question but you had trouble with accessing the nested elements so practice more of it.
+
+Extras Solved in Leetcode:
+No:[1929,3512]
