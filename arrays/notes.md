@@ -99,7 +99,7 @@ Took more time than expected, it is a straightforward question but you had troub
 Took me time to find the correct way of resolving the problem.Doesnt came out instinctively on initialising arrays and pushing to it.
 
 Extras Solved in Leetcode:
-No:[1929,3512,3668,3925,3701,1920,2161]
+No:[1929,3512,3668,3925,3701,1920,2161,3190]
 
 ## 3668. Restore Finishing Order
 
@@ -147,3 +147,6 @@ var concatWithReverse = function(nums) {
 ## 3701. Compute Alternating Sum
 
 If array length less than 2 we returned arr which is wrong,we should return number so i wrapped the array in Number datatype.
+
+## 3190. Find Minimum Operations to Make All Elements Divisible by Three
+Easy stuff but you got the brackets wrong so it took more time than expected.
