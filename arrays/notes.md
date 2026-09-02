@@ -95,4 +95,50 @@ Whenever you want to eliminate duplicates use XOR(^)
 Took more time than expected, it is a straightforward question but you had trouble with accessing the nested elements so practice more of it.
 
 Extras Solved in Leetcode:
-No:[1929,3512]
+No:[1929,3512,3668,3925,3701]
+
+## 3668. Restore Finishing Order
+
+Originally you submitted
+
+```
+var recoverOrder = function(order, friends) {
+    const result= order.filter(num=>friends.includes(num));
+    return result
+};
+```
+
+It is O(m\*n) time complexity but gpt suggested the below code which is O(n)
+
+```
+var recoverOrder = function(order, friends) {
+    const friendsSet=new Set(friends)
+    const result= order.filter(num=>friendsSet.has(num));
+    return result
+};
+```
+
+The main difference is includes() check every element which results in extra looping while .has() is hash based lookup which has constant time complexity.
+
+## 3925. Concatenate Array With Reverse
+
+Originally we did,
+
+```
+let newArr = [...nums]
+    for (let i = nums.length - 1; i >= 0; i--) {
+        newArr.push(nums[i])
+    }
+```
+
+but users submitted something like this below and it has better complexity comparatively.
+
+```
+var concatWithReverse = function(nums) {
+    let reversedArr  = nums.toReversed()
+    return  [...nums, ...reversedArr]
+};
+```
+
+## 3701. Compute Alternating Sum
+If array length less than 2 we returned arr which is wrong,we should return number so i wrapped the array in Number datatype.
