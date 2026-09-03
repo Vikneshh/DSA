@@ -25,3 +25,11 @@ Due to recursive call stack frames.
 ## sumOfNumbersInArray
 
 This problem looks easy but while solving with recursion without traditional for loop you made many mistakes and you dont have an idea of how to solve it recursively so please look at it more when you get time.
+
+## isPowerOfTwo
+
+You got the idea to solve this but you dont know the function names and got to know them by referring on the google so it is quite good of a question to go through.
+
+But akshay asked you to solve it using recursion but you dont know how to do it.So Please look at his solution in the code too.
+
+**Note :** Everything that can be solved with a for loop (iteration) can also be solved using recursion
