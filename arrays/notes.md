@@ -98,9 +98,6 @@ Took more time than expected, it is a straightforward question but you had troub
 
 Took me time to find the correct way of resolving the problem.Doesnt came out instinctively on initialising arrays and pushing to it.
 
-Extras Solved in Leetcode:
-No:[1929,3512,3668,3925,3701,1920,2161,3190]
-
 ## 3668. Restore Finishing Order
 
 Originally you submitted
@@ -149,4 +146,12 @@ var concatWithReverse = function(nums) {
 If array length less than 2 we returned arr which is wrong,we should return number so i wrapped the array in Number datatype.
 
 ## 3190. Find Minimum Operations to Make All Elements Divisible by Three
+
 Easy stuff but you got the brackets wrong so it took more time than expected.
+
+## ValidPalindrome
+
+You solved it by own but you dont know the regex expression so remember it and go through it when you get time.
+
+Extras Solved in Leetcode:
+No:[1929,3512,3668,3925,3701,1920,2161,3190,2011,509]
