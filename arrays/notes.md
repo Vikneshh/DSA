@@ -153,5 +153,9 @@ Easy stuff but you got the brackets wrong so it took more time than expected.
 
 You solved it by own but you dont know the regex expression so remember it and go through it when you get time.
 
+## 1512
+
+I have solved the problems using O(n\*n) because i cant think of any better solution other than that but leetcode discussion says there is a better solution with time complexity of O(n).Let's see it.
+
 Extras Solved in Leetcode:
-No:[1929,3512,3668,3925,3701,1920,2161,3190,2011,509]
+No:[1929,3512,3668,3925,3701,1920,2161,3190,2011,509,1512]
