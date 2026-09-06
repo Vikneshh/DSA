@@ -32,4 +32,8 @@ You got the idea to solve this but you dont know the function names and got to k
 
 But akshay asked you to solve it using recursion but you dont know how to do it.So Please look at his solution in the code too.
 
+## generateFibSequence
+
+Actually you took hint from gpt and solved the problem but you dont have any idea in depth on how to solve this.Always look at how other people with less runtime solving it to learn more about it.
+
 **Note :** Everything that can be solved with a for loop (iteration) can also be solved using recursion
