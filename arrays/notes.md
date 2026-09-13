@@ -157,5 +157,10 @@ You solved it by own but you dont know the regex expression so remember it and g
 
 I have solved the problems using O(n\*n) because i cant think of any better solution other than that but leetcode discussion says there is a better solution with time complexity of O(n).Let's see it.
 
+## digitFrequencyStore
+
+I came up with the worst solution and that too by referring a lot on how to access properties objects etc in google.I got a accepted by beating 5%.
+Now lets look at other people code, when i saw it i was flabbergasted by someone who came up with a easy solution which we do in reversing an array.
+
 Extras Solved in Leetcode:
 No:[1929,3512,3668,3925,3701,1920,2161,3190,2011,509,1512]
