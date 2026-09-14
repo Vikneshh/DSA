@@ -162,5 +162,17 @@ I have solved the problems using O(n\*n) because i cant think of any better solu
 I came up with the worst solution and that too by referring a lot on how to access properties objects etc in google.I got a accepted by beating 5%.
 Now lets look at other people code, when i saw it i was flabbergasted by someone who came up with a easy solution which we do in reversing an array.
 
+## rectangleOverlap
+
+Referred google on how to find the intersection between two rectangles with the coordinates and it gave this formula so i wrote the code.
+
+```
+Intersection Width (w) = max(0, min(x₂, x₄) - max(x₁, x₃))
+Intersection Height (h) = max(0, min(y₂, y₄) - max(y₁, y₃))
+Area Of Intersection = w × h
+```
+
+If either w or h calculates to zero or negative, the rectangles do not overlap, and the intersection area is 0 because to find intersection we just multiply the intersection width and intersection height of the rectangle.
+
 Extras Solved in Leetcode:
 No:[1929,3512,3668,3925,3701,1920,2161,3190,2011,509,1512]
