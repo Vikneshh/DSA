@@ -174,5 +174,11 @@ Area Of Intersection = w × h
 
 If either w or h calculates to zero or negative, the rectangles do not overlap, and the intersection area is 0 because to find intersection we just multiply the intersection width and intersection height of the rectangle.
 
+## 25.twoFarthestHouses
+
+You have solved this starightforward questions and submitted the solution but there comes the new test case with false output([arr2]) and after you checked you didnt account from the right side of the array.So you made another loop to iterate through the last and got the answer
+
+So when you gone through other people solutions you understood there is no need for two loops although the basic approach is iterate through both sides of the array.You have no idea of how to solve it right look at the code.
+
 Extras Solved in Leetcode:
 No:[1929,3512,3668,3925,3701,1920,2161,3190,2011,509,1512,3783]
