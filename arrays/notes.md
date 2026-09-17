@@ -185,5 +185,8 @@ I have solved the problem after some tries but I have pasted a solution from oth
 
 By his solution I understood one thing, the question is to check if they are equal not make them equal.
 
+## rotateStrings
+Straightforward question but not able to come up with a solution although with methods.Get to know about the slice method.Only one thing we do is take the remaining elements then the first element and then merge them until loop ends and all other things are just handling edge cases which even a child can do but you cant.
 Extras Solved in Leetcode:
+
 No:[1929,3512,3668,3925,3701,1920,2161,3190,2011,509,1512,3783,2833]
