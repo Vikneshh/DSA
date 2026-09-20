@@ -189,4 +189,14 @@ By his solution I understood one thing, the question is to check if they are equ
 Straightforward question but not able to come up with a solution although with methods.Get to know about the slice method.Only one thing we do is take the remaining elements then the first element and then merge them until loop ends and all other things are just handling edge cases which even a child can do but you cant.
 Extras Solved in Leetcode:
 
+## separateDigits
+It took me more time than expected and somebody solved the problem so easily and i have integrated that solution too.It shows good thinking behaviour of others.
+
+**Note:** When we say O(N), we need to clearly define what N represents.
+For your separateDigits problem, if N means number of elements in nums, then there's a subtle issue: numbers can have different numbers of digits.
+Example:
+nums = [1, 222222222222]
+There are only N = 2 elements, but you process 13 digits.
+So strictly speaking, complexity depends on the total number of digits, not merely nums.length.
+
 No:[1929,3512,3668,3925,3701,1920,2161,3190,2011,509,1512,3783,2833]
