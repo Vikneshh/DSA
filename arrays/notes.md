@@ -181,15 +181,18 @@ You have solved this starightforward questions and submitted the solution but th
 So when you gone through other people solutions you understood there is no need for two loops although the basic approach is iterate through both sides of the array.You have no idea of how to solve it right look at the code.\
 
 ## stringsCanBeEqual
+
 I have solved the problem after some tries but I have pasted a solution from other person who got the solution as an straightforward approach in an easy way.Look into his thinking behaviour.
 
 By his solution I understood one thing, the question is to check if they are equal not make them equal.
 
 ## rotateStrings
+
 Straightforward question but not able to come up with a solution although with methods.Get to know about the slice method.Only one thing we do is take the remaining elements then the first element and then merge them until loop ends and all other things are just handling edge cases which even a child can do but you cant.
 Extras Solved in Leetcode:
 
 ## separateDigits
+
 It took me more time than expected and somebody solved the problem so easily and i have integrated that solution too.It shows good thinking behaviour of others.
 
 **Note:** When we say O(N), we need to clearly define what N represents.
@@ -199,4 +202,8 @@ nums = [1, 222222222222]
 There are only N = 2 elements, but you process 13 digits.
 So strictly speaking, complexity depends on the total number of digits, not merely nums.length.
 
-No:[1929,3512,3668,3925,3701,1920,2161,3190,2011,509,1512,3783,2833]
+## reverseDegreeOfString
+
+Although i solved this straightforward prob easily some other guy came with a crazy idea of solving this without inbuilt function to get the charcode and i have added that.
+
+No:[1929,3512,3668,3925,3701,1920,2161,3190,2011,509,1512,3783,2833,1401,3870]
