@@ -1,3 +1,7 @@
 ## addTwoPromises
 
 You may ask why this one liner problem here.Ask yourself why cant you even solve a one liner problem da.You didnt even know how to add it or resolve it right , thats why i add them here for you revision.I will add everything you cant solve in your try without looking at solutions
+
+## waterBottles
+
+Took me a hell lot of time to build this logic myself.To be frank it took me few days on and off to build this logic myself.Because i didnt thought of looping it until when i have to see the need for it after a day.Anyway happy that i solved it by myself at the end of the few days.
