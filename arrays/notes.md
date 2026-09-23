@@ -206,4 +206,10 @@ So strictly speaking, complexity depends on the total number of digits, not mere
 
 Although i solved this straightforward prob easily some other guy came with a crazy idea of solving this without inbuilt function to get the charcode and i have added that.
 
+## minimumCommonValue
+
+I have solved the problem with hashmap object which consumes O(n) space and time complexity but a other guy solution came up with O(n) space complexity and O(1) time complexity which I though was not possible and I have added that in the code as well.
+
+The only word which makes his two pointer approach work is the **non-decreasing order** which the question has.This approach wouldnt work in decreasing or in random order.But though at the end of the day he gave the perfect solution for the given problem.
+
 No:[1929,3512,3668,3925,3701,1920,2161,3190,2011,509,1512,3783,2833,1401,3870]
