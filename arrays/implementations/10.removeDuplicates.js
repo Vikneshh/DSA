@@ -24,9 +24,9 @@ console.log(removeDuplicates(arr));
 function removeDup(numsArr){
 let x=0;
 for (let i = 0; i < numsArr.length; i++) {
-if(arr[i]>arr[x]){
+if(numsArr[i]>numsArr[x]){
   x++;
-  arr[x]=arr[i]
+  numsArr[x]=numsArr[i]
 }  
 }
 return x+1
