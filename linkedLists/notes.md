@@ -9,3 +9,11 @@ I overcomplicated the approach by checking for fast.next.next.It doesnt matter i
 ## linkedListsCycle
 
 This is a straightforward problem solved using N space complexity but akshay said there is a better SC for this question using another algorithm but i cant think of any so we will see the next video to find it out.
+
+**Floyd Cycle Finding Algorithm :**
+
+Floyd's Cycle-Finding Algorithm is a two-pointer technique that uses a slow pointer moving one step at a time and a fast pointer moving two steps at a time to detect a cycle and find its starting node in linear time and constant space.
+
+It is also known as **Tortoise and the Hare algorithm**.
+
+I have added that code on the file please go through it .Akshay solved it slightly differently but it is my solution by listening to his algo explanation.
