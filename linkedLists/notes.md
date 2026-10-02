@@ -17,3 +17,7 @@ Floyd's Cycle-Finding Algorithm is a two-pointer technique that uses a slow poin
 It is also known as **Tortoise and the Hare algorithm**.
 
 I have added that code on the file please go through it .Akshay solved it slightly differently but it is my solution by listening to his algo explanation.
+
+## palindromeLinkedLists
+
+At first i thought of reversing the linked lists and compare them but i found out that we cant compare them.Akshay showed a solution in which at first he find the middle element and then reverse the second list which is present after the middle element then at the end they compare the first lists and second lists **values not nodes**
