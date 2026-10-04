@@ -21,3 +21,9 @@ I have added that code on the file please go through it .Akshay solved it slight
 ## palindromeLinkedLists
 
 At first i thought of reversing the linked lists and compare them but i found out that we cant compare them.Akshay showed a solution in which at first he find the middle element and then reverse the second list which is present after the middle element then at the end they compare the first lists and second lists **values not nodes**
+
+## removeElement
+
+Cant accept the fact you cant solve this problem da.
+
+Anyway akshay introduced the concept of using **Sentil Nodes(Guard Nodes)**. Other than that this is a simple problem but its just tricky because of utilising a new concept of sentinel nodes.
