@@ -27,3 +27,10 @@ At first i thought of reversing the linked lists and compare them but i found ou
 Cant accept the fact you cant solve this problem da.
 
 Anyway akshay introduced the concept of using **Sentil Nodes(Guard Nodes)**. Other than that this is a simple problem but its just tricky because of utilising a new concept of sentinel nodes.
+
+## removeNthNodeFromList
+
+### Two Pass Method
+
+Whenever you encounter the word deletion in linked lists always use **Sentinel Node**.
+First pass found the length and second pass moved the pointer.
