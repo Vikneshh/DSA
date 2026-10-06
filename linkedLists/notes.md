@@ -34,3 +34,8 @@ Anyway akshay introduced the concept of using **Sentil Nodes(Guard Nodes)**. Oth
 
 Whenever you encounter the word deletion in linked lists always use **Sentinel Node**.
 First pass found the length and second pass moved the pointer.
+
+### One Pass Method
+
+He used a two pointer approach in which he started the first at nth position from start while he started the second at the sentinelNode itself.So essentially when the first.next is null then the second will be at the previous index to nthnode from last so you can remove it easily.
+He claims it as one pass approach and i thought he is running two loops then why one pass.But it turns out the loops run for n/2 elements.So n/2+n/2 = n.And it is a best approach too.
