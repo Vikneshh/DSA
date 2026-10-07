@@ -39,3 +39,11 @@ First pass found the length and second pass moved the pointer.
 
 He used a two pointer approach in which he started the first at nth position from start while he started the second at the sentinelNode itself.So essentially when the first.next is null then the second will be at the previous index to nthnode from last so you can remove it easily.
 He claims it as one pass approach and i thought he is running two loops then why one pass.But it turns out the loops run for n/2 elements.So n/2+n/2 = n.And it is a best approach too.
+
+## deleteDuplicates
+
+Solved it but encountered an edge case and used an else if statement and all testcases are passed but im not satisfied with my code.
+
+And then akshay code was so simple no pointers etc just straightforward code and i thought i found a bug in his code for my testcase which contains three duplicates of a number because he checks only 2, curr and curr.next and moves to curr.next.next so i thought it would fail for my testcase and when i run it , it passed , so then i debugged and dry run it and it turns out although it fixes the element it got checked in next pass.
+
+My instinct failed but learned that his code works perfectly and is readable too.
