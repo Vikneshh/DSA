@@ -47,3 +47,11 @@ Solved it but encountered an edge case and used an else if statement and all tes
 And then akshay code was so simple no pointers etc just straightforward code and i thought i found a bug in his code for my testcase which contains three duplicates of a number because he checks only 2, curr and curr.next and moves to curr.next.next so i thought it would fail for my testcase and when i run it , it passed , so then i debugged and dry run it and it turns out although it fixes the element it got checked in next pass.
 
 My instinct failed but learned that his code works perfectly and is readable too.
+
+## oddEvenLinkedLists
+
+I found the approach myself and wrote the code for it but i was returning odd instead of head. Odd was pointing to last element and head is the correct pointer to return and understood that by the akshay's code.
+
+Always remember the odd and even are references to the same node so when you make modifications in them it affects head and that's why returning head results in answer or else it wont.
+
+**Note:** All Linked Lists will mostly be Time Complexity : O(N) and Space Complexity : O(1)
