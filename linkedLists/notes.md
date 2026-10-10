@@ -58,4 +58,12 @@ Always remember the odd and even are references to the same node so when you mak
 
 I have no idea on how to solve these problem .Saw akshay solution and solved it.Practice more on it.
 
+## rotateLists
+
+I have took much time and solved with O(N SQUARE) TC at first successful submission.With some more time i reduced the complexity from n2 to n with many for loops which made the code very clumsy.
+
+But akshay used two pointer fast and slow like in removing from nth node problem, he started one at head and another at kth position and that made the whole problem easy from there because of this two pointer approach.
+
+Final TC is O(N) and SC is O(1) with better code readability.
+
 **Note:** All Linked Lists will mostly be Time Complexity : O(N) and Space Complexity : O(1)
