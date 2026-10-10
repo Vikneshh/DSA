@@ -54,4 +54,8 @@ I found the approach myself and wrote the code for it but i was returning odd in
 
 Always remember the odd and even are references to the same node so when you make modifications in them it affects head and that's why returning head results in answer or else it wont.
 
+## sumOfNumbers
+
+I have no idea on how to solve these problem .Saw akshay solution and solved it.Practice more on it.
+
 **Note:** All Linked Lists will mostly be Time Complexity : O(N) and Space Complexity : O(1)
