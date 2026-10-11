@@ -1,0 +1,24 @@
+// LeetCode - 24. Swap Nodes in Pairs
+
+// Akshay Solution
+function swapPairs(head) {
+  if (!head || !head.next) return head;
+  let dummy = new ListNode();
+  dummy.next = head;
+  let prev = dummy;
+  let curr = head;
+  let nextEl = curr.next;
+  while (curr && curr.next) {
+    prev.next = nextEl;
+    curr.next = nextEl.next;
+    nextEl.next = curr;
+
+    prev = curr;
+    curr = prev.next;
+    nextEl = curr && curr.next;
+  }
+  return dummy.next;
+}
+
+let head = [1, 2, 3, 4];
+console.log(swapPairs(head));

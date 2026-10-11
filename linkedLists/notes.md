@@ -66,4 +66,10 @@ But akshay used two pointer fast and slow like in removing from nth node problem
 
 Final TC is O(N) and SC is O(1) with better code readability.
 
+## 12.swapNodesInPair
+
+No idea on how to solve this, seen akshay solution and solved it.
+
+Thing to take away from this sum is adding sentinel node and maintaining three pointers (prev,curr,next) and put them in a loop and swap them iteratively until curr &&curr.next is there.
+
 **Note:** All Linked Lists will mostly be Time Complexity : O(N) and Space Complexity : O(1)
