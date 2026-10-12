@@ -70,6 +70,16 @@ Final TC is O(N) and SC is O(1) with better code readability.
 
 No idea on how to solve this, seen akshay solution and solved it.
 
+### Iterative Approach
+
 Thing to take away from this sum is adding sentinel node and maintaining three pointers (prev,curr,next) and put them in a loop and swap them iteratively until curr &&curr.next is there.
+
+TC - O(N) , SC - O(1)
+
+### Recursive Approach
+
+Tricky to understand but its easier to implement codewise.But space complexity wise using recursion for this solution is not good because it puts elements in the call stack before other ones gets executed.It puts n/2 functions in call stack to successfully execute it.So always go with iterative approach for this problem. It is easier to understand too.
+
+TC - O(N) , SC - O(N)
 
 **Note:** All Linked Lists will mostly be Time Complexity : O(N) and Space Complexity : O(1)

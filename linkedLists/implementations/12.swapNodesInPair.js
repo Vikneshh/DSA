@@ -1,6 +1,6 @@
 // LeetCode - 24. Swap Nodes in Pairs
 
-// Akshay Solution
+// Akshay Iterative Solution
 function swapPairs(head) {
   if (!head || !head.next) return head;
   let dummy = new ListNode();
@@ -19,6 +19,17 @@ function swapPairs(head) {
   }
   return dummy.next;
 }
+
+// Akshay Recursive Solution
+var swapPairs = function (head) {
+  if (!head || !head.next) return head;
+  let left = head;
+  let right = head.next;
+
+  left.next = swapPairs(right.next);
+  right.next = left;
+  return right;
+};
 
 let head = [1, 2, 3, 4];
 console.log(swapPairs(head));
