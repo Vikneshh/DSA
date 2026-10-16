@@ -7,3 +7,15 @@ I have solved it with and without methods.But akshay has solved it with two loop
 Had no idea of solving it and asked claude to give path and after that you figured out yourselves.
 
 Simple: Go through elements and add depth.If before and after depth values are !0 then keep that element.
+
+## jewelsAndStones
+
+You solved optimizely with object but akshay used Set because the question mentioned jewels has non duplicates only so he used set for quick lookup and retrieval and none of the content will be lost bcoz of non duplicates.
+
+The Important thing to note over here is Akshay said this problems TC is O(N) and SC is O(1);
+
+_Note::_ Space complexity here is 1 because the question mentioned only english alphabets in lowerCase and UpperCase will be there.If there are no duplicates in Set then the maximum value it can have is 52(26+26) so it is constant because it can be represented in constant number no matter the size of the input.
+
+Even if the question mentioned there wil be special characters then also it is constant because it can also be counted and doesnt change with inputs.
+
+It is not possible for numbers bcoz numbers are infinite but strings are finite so this is such a mind blowing good thought he gave to us.
