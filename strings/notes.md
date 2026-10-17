@@ -19,3 +19,7 @@ _Note::_ Space complexity here is 1 because the question mentioned only english 
 Even if the question mentioned there wil be special characters then also it is constant because it can also be counted and doesnt change with inputs.
 
 It is not possible for numbers bcoz numbers are infinite but strings are finite so this is such a mind blowing good thought he gave to us.
+
+## mostFrequentSum
+
+Solved it by myself after an hour but couldnt come up with a optimized solution ,TC - O(M\*N), SC - O(1)
