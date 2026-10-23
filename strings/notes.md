@@ -24,4 +24,8 @@ It is not possible for numbers bcoz numbers are infinite but strings are finite 
 
 Solved it by myself after an hour but couldnt come up with a optimized solution ,TC - O(M\*N), SC - O(1)
 
+## 5.reverseString2
+
+Solved using brute force method.Lets see how akshay solve this and i can rework this without some inbuilt functions too.
+
 Other solved questions : [1221]
