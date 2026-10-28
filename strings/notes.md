@@ -28,4 +28,10 @@ Solved it by myself after an hour but couldnt come up with a optimized solution 
 
 Solved using brute force method.Lets see how akshay solve this and i can rework this without some inbuilt functions too.
 
+## validPalindrome
+
+Solved this using two pointers unlike like old approach which uses O(N) Space and Time complexity.
+
+This approach uses O(1) - Space Complexity and O(N) - Time Complexity
+
 Other solved questions : [1221]

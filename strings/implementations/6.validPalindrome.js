@@ -1,0 +1,26 @@
+// LeetCode - 125. Valid Palindrome
+function isPalindrome (s) {
+    let x = 0;
+    let y = s.length - 1;
+    while (x < y) {
+        if (!s[x].toLowerCase().match(/[a-z0-9]/i)) {
+            ++x
+            continue
+        }
+        if (!s[y].toLowerCase().match(/[a-z0-9]/i)) {
+            --y
+            continue
+        }
+        if (s[x].toLowerCase() !== s[y].toLowerCase()) {
+            return false
+        }
+        else {
+            x++
+            y--
+        }
+    }
+    return true
+};
+let s = "A man, a plan, a canal: Panama";
+
+console.log(isPalindrome(s))
