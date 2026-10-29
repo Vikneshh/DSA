@@ -30,8 +30,10 @@ Solved using brute force method.Lets see how akshay solve this and i can rework 
 
 ## validPalindrome
 
-Solved this using two pointers unlike like old approach which uses O(N) Space and Time complexity.
+We can solve this problem in two ways as akshay teached.Watch the video to know more but here in code we had only one solution.
 
-This approach uses O(1) - Space Complexity and O(N) - Time Complexity
+Solved this using **two pointers** unlike like old approach which uses O(N) Space and Time complexity.
+
+This approach uses O(1) - Space Complexity and O(N) - Time Complexity.
 
 Other solved questions : [1221]
