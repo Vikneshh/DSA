@@ -36,4 +36,10 @@ Solved this using **two pointers** unlike like old approach which uses O(N) Spac
 
 This approach uses O(1) - Space Complexity and O(N) - Time Complexity.
 
+## largestOddNumber
+
+My solution wont pass for big integers because we loss precision for bigints.
+
+But akshay solution is actually a good idea and that will pass.
+
 Other solved questions : [1221]
