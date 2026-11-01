@@ -42,4 +42,10 @@ My solution wont pass for big integers because we loss precision for bigints.
 
 But akshay solution is actually a good idea and that will pass.
 
+## longestCommonPrefix
+
+No idea of solving this problem. Saw akshay video and solved it.
+
+Whats more interesting is that it has a TC - 0(N) , SC-O(1) although we run nested loop. bcoz acc to code we go to every element only once although if we use two loops.
+
 Other solved questions : [1221]
