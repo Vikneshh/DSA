@@ -48,4 +48,14 @@ No idea of solving this problem. Saw akshay video and solved it.
 
 Whats more interesting is that it has a TC - 0(N) , SC-O(1) although we run nested loop. bcoz acc to code we go to every element only once although if we use two loops.
 
+## validAnagram
+
+### Brute Force Approach
+
+Initially i thought of solving this with hash map and comparing the variables with numbers but akshay said a good approach of sorting and comparing because i never thought i can sort strings.
+
+He shown a way of converting that to arrays then sort then join and compare them because we can only sort arrays. Although it is not a ideal solution because it uses inbuilt functions this approach is good.
+
+Has a TC - O(nlogn) , SC -O(N). SC is N because in js strings are immutable so the original string cant be modified so it can only store that in new variables so this approach is n space complexity but in some languages strings are mutable and they carry O(1) space complexity.
+
 Other solved questions : [1221]
