@@ -58,4 +58,12 @@ He shown a way of converting that to arrays then sort then join and compare them
 
 Has a TC - O(nlogn) , SC -O(N). SC is N because in js strings are immutable so the original string cant be modified so it can only store that in new variables so this approach is n space complexity but in some languages strings are mutable and they carry O(1) space complexity.
 
+### Akshay Solution
+
+Solved it by hashmap.Created a map and stored the count and then decreased the count as we encounter the variables and at last if it is not equal to 0 then we return false else true.
+
+TC -O(N) , SC - O(1). Bcoz english lowercase only consists of 26 chars so although if we store every word it will be constant 26.ss
+
 Other solved questions : [1221]
+
+Maps and Strings are deadly combination.You can mostly come with O(1) space complexity.
