@@ -64,6 +64,14 @@ Solved it by hashmap.Created a map and stored the count and then decreased the c
 
 TC -O(N) , SC - O(1). Bcoz english lowercase only consists of 26 chars so although if we store every word it will be constant 26.ss
 
+## Isomorphic Strings
+
+I used a map to create one way mapping and check the reverse way using sets and maps lengths.
+
+Akshay approach is clean overall because he used two way mapping and thats it the job is done with checks.
+
+Im proud that i came with an a good solution although the code is not readable.Keep Improving.
+
 Other solved questions : [1221]
 
 Maps and Strings are deadly combination.You can mostly come with O(1) space complexity.
