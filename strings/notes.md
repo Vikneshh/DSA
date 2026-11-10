@@ -72,6 +72,6 @@ Akshay approach is clean overall because he used two way mapping and thats it th
 
 Im proud that i came with an a good solution although the code is not readable.Keep Improving.
 
-Other solved questions : [1221]
+Other solved questions : [1221,1348]
 
 Maps and Strings are deadly combination.You can mostly come with O(1) space complexity.
