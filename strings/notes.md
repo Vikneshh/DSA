@@ -72,6 +72,13 @@ Akshay approach is clean overall because he used two way mapping and thats it th
 
 Im proud that i came with an a good solution although the code is not readable.Keep Improving.
 
-Other solved questions : [1221,1348]
+## groupAnagrams
+
+I cant solve this problem by myself .Saw akshay video and solved it.
+TC - N _ MLOGM
+SC - N _ M
+where n is the number of elements in the array and m is the max length of the elements length in a string within the array.
+
+Other solved questions : [1221]
 
 Maps and Strings are deadly combination.You can mostly come with O(1) space complexity.
