@@ -74,10 +74,23 @@ Im proud that i came with an a good solution although the code is not readable.K
 
 ## groupAnagrams
 
+### Approach 1
+
 I cant solve this problem by myself .Saw akshay video and solved it.
-TC - N _ MLOGM
-SC - N _ M
+
+TC - N\*MLOGM
+
+SC - N\*M
+
 where n is the number of elements in the array and m is the max length of the elements length in a string within the array.
+
+## Approach 2
+
+This one is a optimized approach but the code looks more confusing.The only extra thing we do is here is key generation with delimiters with the count of the alphabets.If you have any doubts just go through his video.
+
+TC - NLOGM
+
+SC - N\*M
 
 Other solved questions : [1221]
 
