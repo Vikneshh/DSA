@@ -92,6 +92,6 @@ TC - NLOGM
 
 SC - N\*M
 
-Other solved questions : [1221]
+Other solved questions : [1221,3110,1108,3794,3280,1678]
 
 Maps and Strings are deadly combination.You can mostly come with O(1) space complexity.
