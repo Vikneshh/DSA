@@ -217,4 +217,4 @@ The only word which makes his two pointer approach work is the **non-decreasing 
 It looks like i complicated it too much and came up with a brute force approach but this guy had a awesome solution in which he calculated the total value in a loop .then in other loop he just subtract the i'th value with total and give the answer of left and right and then he added that element to the left value.
 Such a good approach and im sure it comes with practice and he did well.
 
-No:[1929,3512,3668,3925,3701,1920,2161,3190,2011,509,1512,3783,2833,1401,3870,3736]
+No:[1929,3512,3668,3925,3701,1920,2161,3190,2011,509,1512,3783,2833,1401,3870,3736,3300,3467,1470]
