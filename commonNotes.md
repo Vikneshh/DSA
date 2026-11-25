@@ -21,6 +21,12 @@ We know the Big O Notation teached by akshay so the efficiency of algos is as fo
     ```
 
 ## leetcode jargons
- non decreasing - means increasing with duplicates value.
- Ex: [2,3,3,4,4,5,6,7,8,9,9]
- in-place - must solve the problme without extra space , you have to modify the array by overwriting,swapping and rearranging inside the original array.
+
+non decreasing - means increasing with duplicates value.
+Ex: [2,3,3,4,4,5,6,7,8,9,9]
+in-place - must solve the problme without extra space , you have to modify the array by overwriting,swapping and rearranging inside the original array.
+
+## Solved Problems
+
+Solved some easy level problems below:
+No:[3146,3658,2413,1486,1281,1688,2652]
