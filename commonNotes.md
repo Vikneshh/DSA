@@ -29,4 +29,4 @@ in-place - must solve the problme without extra space , you have to modify the a
 ## Solved Problems
 
 Solved some easy level problems below:
-No:[3146,3658,2413,1486,1281,1688,2652]
+No:[3146,3658,2413,1486,1281,1688,2652,1342,3875,2535]
