@@ -11,3 +11,16 @@ Took me a hell lot of time to build this logic myself.To be frank it took me few
 Solved this maximum 69 problem but i dont know if its good approach because i used inbuilt functions.
 
 But the runtime is 100% in leetcode
+
+## minTimeToVisitAllPoints
+
+If we got the same problem without diagonal movement then we can just add the numbers and return but as diagonal movement is allowed we will solve by the below formula
+
+Solved by **Chebyshev distance** formula.
+
+```
+dx = Math.abs(x2 - x1)
+dy = Math.abs(y2 - y1)
+let final = Math.max(dx, dy)
+
+```
