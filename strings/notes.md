@@ -95,3 +95,9 @@ SC - N\*M
 Other solved questions : [1221,3110,1108,3794,3280,1678]
 
 Maps and Strings are deadly combination.You can mostly come with O(1) space complexity.
+
+## rodsAndRings
+
+The important thing i got remembered by this problem is set uses size instead of length and that one thing took me more time to solve the problem bcoz i used length instead of size so please remember it.
+
+Other Problems Solved : [3461]
